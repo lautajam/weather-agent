@@ -1,0 +1,11 @@
+langchain
+langchain_community
+openai
+requests
+python-dotenv
+fastapi
+uvicorn
+gpt4all
+torch
+transformers
+safetensors

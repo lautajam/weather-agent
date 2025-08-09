@@ -1,0 +1,8 @@
+
+#files
+.env
+
+#folders
+qwen2.5-transformers-0.5b-v1/
+test/
+__pycache__/
